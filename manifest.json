@@ -1,0 +1,50 @@
+{
+  "catalog_version": "0.15.0",
+  "catalog_sha256": "a5653aff2c7023ab62641a741cb16094d1fbcaaeb3fcb5a0777d3029fe52654d",
+  "license": "ODbL-1.0",
+  "files": {
+    "LICENSE.txt": {
+      "sha256": "22a7f31ed617ee13d9aea4f6ff4b664728e347902309ab1d15bc09d2b95e5ef7",
+      "bytes": 230
+    },
+    "README.txt": {
+      "sha256": "f3855757d944dbcec99f659a80aa2f6663cc49c35a9057812c57e0d8881b2589",
+      "bytes": 1557
+    },
+    "aliases.csv": {
+      "sha256": "773e4d298981b01af6ea27e5d6ed187e9fdb167161f906f2ca675ac937bc46bd",
+      "bytes": 261926,
+      "rows": 5952
+    },
+    "facilities.csv": {
+      "sha256": "c154020fb22fa844b0da9f572d8b97d3c23b08912f5a7bd38443e26d758e3b52",
+      "bytes": 2136560,
+      "rows": 13258
+    },
+    "links.csv": {
+      "sha256": "1587489c5c9bec889d3b7c0a56aefb12d30233fa5ecff356d94417115b37c632",
+      "bytes": 1648892,
+      "rows": 27226
+    },
+    "points.csv": {
+      "sha256": "d11dd3a5578b6b80d9003c164a83eeca5a9ca2a975f11035cf5f3e83cb615186",
+      "bytes": 72427,
+      "rows": 927
+    },
+    "producers.csv": {
+      "sha256": "338e3396901fc40af73c8f53895976c68331e454b04de2e58cd6d97bd5a5f674",
+      "bytes": 3600352,
+      "rows": 29579
+    },
+    "room_facts.csv": {
+      "sha256": "a3a09fbe885335a9bf3abcfa48effd5c3ba1f6e66c14bf54de4b62b70844c5a1",
+      "bytes": 352380,
+      "rows": 2519
+    },
+    "tasting_rooms.csv": {
+      "sha256": "5ae1d2b0ee50a03946caeb3ea82cffe29e9306cb02b98e0db9843c650be119d5",
+      "bytes": 2801142,
+      "rows": 13711
+    }
+  }
+}
