@@ -1,4 +1,4 @@
-OpenStreetMap layer of the Racked winery catalog, version 0.15.0
+OpenStreetMap layer of the Racked winery catalog, version 0.15.1
 
 (c) OpenStreetMap contributors. This database is made available under the Open Database License (LICENSE.txt).
 
