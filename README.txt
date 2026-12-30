@@ -1,4 +1,4 @@
-OpenStreetMap layer of the Racked winery catalog, version 0.15.1
+OpenStreetMap layer of the Racked winery catalog, version 0.15.2
 
 (c) OpenStreetMap contributors. This database is made available under the Open Database License (LICENSE.txt).
 
@@ -17,6 +17,7 @@ Files (CSV, UTF-8, comma, every cell in quotes, an empty field means no value)
 
 How it was changed
   Objects for the same business were merged, names and websites were chosen among the merged records, phone numbers and
-  opening hours were completed from the businesses' own websites, and some places were corrected by hand. A place whose
+  opening hours were completed from the businesses' own websites, and some places were corrected by hand. Opening hours
+  that are only days and times are written in one plain weekly form, with the same meaning. A place whose
   coords_source is "curated" has a position set by hand. Where coords_source names a source that is neither OpenStreetMap
   nor "curated", lat and lon are empty: that position is not ours to give. removed_at marks a row no longer in use.
